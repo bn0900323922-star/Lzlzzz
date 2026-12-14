@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>小手机 · AI 角色扮演专属终端</title>
+    <meta name="description" content="专为文字角色扮演与语C打造的高记忆力本地竖屏小手机，集锁屏、桌面、人设卡、世界书、长期记忆与微信式聊天于一体，支持导出独立单文件 HTML。" />
+    <meta property="og:title" content="小手机 · AI 角色扮演专属终端" />
+    <meta property="og:description" content="专为文字角色扮演与语C打造的高记忆力本地竖屏小手机，集锁屏、桌面、人设卡、世界书、长期记忆与微信式聊天于一体。" />
+    <meta property="og:type" content="website" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="秘密基地" />
+    <meta name="theme-color" content="#111317" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <script>
+      (function () {
+        try {
+          var p = new URLSearchParams(window.location.search);
+          if (p.get('mode') === 'companion' || p.get('companion') === '1') {
+            document.title = 'Load · 专属陪伴';
+            var titleMeta = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+            if (titleMeta) titleMeta.setAttribute('content', 'Load陪伴');
+            var touchIcon = document.querySelector('link[rel="apple-touch-icon"]');
+            if (touchIcon) touchIcon.setAttribute('href', '/companion-apple-touch-icon.png');
+            document.addEventListener('DOMContentLoaded', function () {
+              var mf = document.querySelector('link[rel="manifest"]');
+              if (mf) mf.setAttribute('href', '/manifest-companion.json');
+            });
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=DotGothic16&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-stone-100 text-stone-900 antialiased selection:bg-emerald-200 selection:text-stone-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

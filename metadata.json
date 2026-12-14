@@ -1,0 +1,8 @@
+{
+  "name": "Remix Load-",
+  "description": "专为文字角色扮演与语C打造的高记忆力本地竖屏小手机，集锁屏、桌面、人设卡、世界书、长期记忆与微信式聊天于一体。",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

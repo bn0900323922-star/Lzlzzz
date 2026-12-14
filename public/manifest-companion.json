@@ -1,0 +1,32 @@
+{
+  "id": "/?mode=companion",
+  "name": "Load · 专属陪伴",
+  "short_name": "Load陪伴",
+  "description": "单独添加到手机桌面的 Load 陪伴模式，可读取你的页面内容并与你实时对话。",
+  "start_url": "/?mode=companion",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17171b",
+  "theme_color": "#17171b",
+  "icons": [
+    {
+      "src": "/companion-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/companion-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/companion-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
